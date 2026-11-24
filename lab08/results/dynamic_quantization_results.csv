@@ -1,0 +1,2 @@
+model,accuracy_percent,size_mb,latency_ms_per_image_batch_1,backend,backend_available,platform,limitations
+Dynamic Quantization,90.46,1.2506608963012695,0.2674174999507765,qnnpack,"[""qnnpack""]",Apple Silicon (CPU/QNNPACK),Dynamic quantization quantizes Linear weights/activations at inference; CPU export/runtime support is required and MPS kernels are not used.

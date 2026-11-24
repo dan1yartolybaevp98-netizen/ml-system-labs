@@ -1,0 +1,15 @@
+{
+  "status": "validated",
+  "onnx_path": "/Users/daniyar/Downloads/Lab7/lab08/results/baseline_cnn.onnx",
+  "onnxruntime_version": "1.32.0",
+  "available_providers": [
+    "CoreMLExecutionProvider",
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "provider_used": "CPUExecutionProvider",
+  "max_absolute_error": 4.76837158203125e-06,
+  "agreement_within_1e-4": true,
+  "torch_latency_ms_per_image": 0.22166111351301274,
+  "onnxruntime_latency_ms_per_image": 0.1537019464497765
+}

@@ -1,0 +1,2 @@
+model,accuracy_percent,size_mb,latency_ms_per_image_batch_1,backend,calibration_images,backend_available,limitations
+Static Quantization,90.43,0.9803495407104492,0.22087833300853768,qnnpack,500,"[""qnnpack""]",Static quantization requires a representative calibration set and backend-supported quantized operators. Apple Silicon MPS execution may require CPU conversion/QNNPACK.
